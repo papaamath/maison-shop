@@ -21,6 +21,7 @@ export const NAV_LINKS = [
   { to: "/admin/affiche", label: "Affiche publicitaire" },
   { to: "/admin/associes", label: "Associes" },
   { to: "/shop", label: "Voir la boutique" },
+  { to: "/admin/marges", label: "Prix d'achat & marges" },
 ];
 
 // Determine le lien actif a partir de l'URL courante.
